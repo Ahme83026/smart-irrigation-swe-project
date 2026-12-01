@@ -19,3 +19,15 @@
 |U15| Report gate malfunction | system alerts Canal Engineer of malfunctions | Canal Engineer / Gatekeeper | Smart Gate mulfunction |
 |U16| Open and close automatically | the smart gates open and close automatically at the start and end of turns | Smart Gate Vendor | start and end of turns |
 |U17| Report soil moisture | every hour the sensor reports the soil moisture | IoT Sensor  | Every hour |
+### **After Applying CRUD Technique**
+| **UC ID** | **UC name** | **Brief UC Description** | **Actors** | **Domain class that resulted the new overlooked case by applying CRUD** |
+|:----:|:----:|:----:|:---:|:---:|
+|U18| create violation | a new violation is created by the association head | Association head  | Violation |
+|**U19**| create Record violation | tbd | Association head  | Violation |
+|U20| update violation | update existing violation | Association head  | Violation |
+|U21| create summer allocation policy | a new policy is created for a season | Ministry  | Ministry |
+|U22| create dry month priority policy | a new policy is created for the occurence of a dry month | Ministry  | Ministry |
+|U23| record approved exceptions | ministry approve any exceptions for the allocation policy | Ministry  | Ministry |
+|U24| update summer allocation policy | update a season's allocation policy | Ministry  | Ministry |
+|U25| update dry month priority policy | update an exisiting policy | Ministry  | Ministry |
+|**U26**| record canal capacity | gate reads current remaining capacity | Smart Gate  | Smart Gate |
