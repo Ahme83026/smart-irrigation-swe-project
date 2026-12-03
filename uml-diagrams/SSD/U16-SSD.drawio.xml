@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="2aMRVqjlypy0BcduoBVT" name="Page-2">
+    <mxGraphModel dx="2341" dy="917" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uqoWaO9vj7rXGPc7WUqW-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="loop" vertex="1">
+          <mxGeometry height="708" width="1140" x="-30" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="830" width="20" x="140" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Smart gate" vertex="1">
+          <mxGeometry height="30" width="80" x="110" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="820" width="20" x="720" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Canal engineer" vertex="1">
+          <mxGeometry height="30" width="90" x="685" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="System" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="8jDQCqAK3_h2iYMatRQv-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="840" as="sourcePoint" />
+            <mxPoint x="450" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[for each scheduled turn]" vertex="1">
+          <mxGeometry height="30" width="140" x="60" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-8" edge="1" parent="1" style="html=1;labelBackgroundColor=#ffffff;startArrow=none;startFill=0;startSize=6;endArrow=open;endFill=0;endSize=6;jettySize=auto;orthogonalLoop=1;strokeWidth=1;dashed=1;fontSize=14;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;" value="">
+          <mxGeometry height="60" relative="1" width="60" as="geometry">
+            <mxPoint x="440.5" y="220" as="sourcePoint" />
+            <mxPoint x="150" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="opencommand(gate,turn)" vertex="1">
+          <mxGeometry height="30" width="150" x="230" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="290" as="sourcePoint" />
+            <mxPoint x="440.5" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="reportgateevent(gate,time,open)" vertex="1">
+          <mxGeometry height="30" width="180" x="210" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-12" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="opt" vertex="1">
+          <mxGeometry height="300" width="890" x="90" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[gate reports a fault]" vertex="1">
+          <mxGeometry height="30" width="110" x="150" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-17" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="450" as="sourcePoint" />
+            <mxPoint x="440.5" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="reportfault(time,gate,fault)" vertex="1">
+          <mxGeometry height="30" width="160" x="200" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="alertFault(gate,fault)" vertex="1">
+          <mxGeometry height="30" width="120" x="530" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-22" edge="1" parent="1" style="html=1;labelBackgroundColor=#ffffff;startArrow=none;startFill=0;startSize=6;endArrow=open;endFill=0;endSize=6;jettySize=auto;orthogonalLoop=1;strokeWidth=1;dashed=1;fontSize=14;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;" target="8jDQCqAK3_h2iYMatRQv-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="470" as="sourcePoint" />
+            <mxPoint x="520" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-23" edge="1" parent="1" style="html=1;labelBackgroundColor=#ffffff;startArrow=none;startFill=0;startSize=6;endArrow=open;endFill=0;endSize=6;jettySize=auto;orthogonalLoop=1;strokeWidth=1;dashed=1;fontSize=14;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;" value="">
+          <mxGeometry height="60" relative="1" width="60" as="geometry">
+            <mxPoint x="440.5" y="700" as="sourcePoint" />
+            <mxPoint x="150" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="closecommand(gate,turn)" vertex="1">
+          <mxGeometry height="30" width="140" x="240" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-25" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="780" as="sourcePoint" />
+            <mxPoint x="440.5" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8jDQCqAK3_h2iYMatRQv-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="reportgateevent(gate,time,close)" vertex="1">
+          <mxGeometry height="30" width="190" x="185" y="740" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
