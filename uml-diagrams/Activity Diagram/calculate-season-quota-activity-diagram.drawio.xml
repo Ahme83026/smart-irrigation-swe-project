@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="yrVRTpMIAiszQrF6vXOi">
+    <mxGraphModel dx="5104" dy="3283" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="elLDo4Ls7z1Jy0_g5Qhp-1" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="2545" x="4" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="elLDo4Ls7z1Jy0_g5Qhp-2" parent="1" style="line;strokeWidth=2;direction=south;html=1;" value="" vertex="1">
+          <mxGeometry height="3287" width="10" x="846" y="11" as="geometry" />
+        </mxCell>
+        <mxCell id="elLDo4Ls7z1Jy0_g5Qhp-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;System&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="1183" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-7" edge="1" parent="1" source="elLDo4Ls7z1Jy0_g5Qhp-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;strokeWidth=3;" target="x4fzOsWF1VJp-K17JvPy-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="elLDo4Ls7z1Jy0_g5Qhp-4" parent="1" style="shape=waypoint;sketch=0;fillStyle=solid;size=6;pointerEvents=1;points=[];fillColor=none;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;strokeWidth=10;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="405" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-11" edge="1" parent="1" source="elLDo4Ls7z1Jy0_g5Qhp-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;strokeWidth=3;" target="elLDo4Ls7z1Jy0_g5Qhp-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="elLDo4Ls7z1Jy0_g5Qhp-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="&lt;font style=&quot;&quot;&gt;read local farmer seasonal crops&lt;/font&gt;" vertex="1">
+          <mxGeometry height="129" width="270.25" x="1147.88" y="161" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-14" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;strokeWidth=3;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="x4fzOsWF1VJp-K17JvPy-13">
+          <mxGeometry relative="1" x="-0.3305" as="geometry">
+            <mxPoint x="1391.2600000000007" y="432" as="sourcePoint" />
+            <mxPoint x="1725.0000000000005" y="531" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="elLDo4Ls7z1Jy0_g5Qhp-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="read local farmer existing active plots" vertex="1">
+          <mxGeometry height="129" width="254.5" x="1155.76" y="367" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;LocalFarmer&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="325" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-5" parent="1" style="line;strokeWidth=2;direction=south;html=1;" value="" vertex="1">
+          <mxGeometry height="3291" width="10" x="1696" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-9" edge="1" parent="1" source="x4fzOsWF1VJp-K17JvPy-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;strokeWidth=3;" target="x4fzOsWF1VJp-K17JvPy-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="register crops" vertex="1">
+          <mxGeometry height="129" width="254.5" x="287.75" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-10" edge="1" parent="1" source="x4fzOsWF1VJp-K17JvPy-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;strokeWidth=3;curved=0;" target="elLDo4Ls7z1Jy0_g5Qhp-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="&lt;font style=&quot;&quot;&gt;register plots&lt;/font&gt;" vertex="1">
+          <mxGeometry height="129" width="270.25" x="279.88" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;Ministry&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="1983" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-18" edge="1" parent="1" source="x4fzOsWF1VJp-K17JvPy-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="x4fzOsWF1VJp-K17JvPy-24">
+          <mxGeometry relative="1" x="0.0003" as="geometry">
+            <Array as="points">
+              <mxPoint x="2138.3" y="614.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="create summer allocation policy" vertex="1">
+          <mxGeometry height="129" width="254.5" x="2013" y="367" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-4" edge="1" parent="1" source="x4fzOsWF1VJp-K17JvPy-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;strokeColor=default;curved=0;" target="x4fzOsWF1VJp-K17JvPy-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="read summer allocation policy" vertex="1">
+          <mxGeometry height="129" width="254.5" x="1160.28" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-7" edge="1" parent="1" source="x4fzOsWF1VJp-K17JvPy-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=0;" target="N6MQlaColZcBoYKsDwMd-20">
+          <mxGeometry relative="1" x="0.6786" as="geometry">
+            <mxPoint x="1565.66" y="818.69" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-9" connectable="0" parent="N6MQlaColZcBoYKsDwMd-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=25;fontStyle=1" value="no" vertex="1">
+          <mxGeometry relative="1" x="-0.655" y="-1" as="geometry">
+            <mxPoint x="11" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-21" edge="1" parent="1" source="x4fzOsWF1VJp-K17JvPy-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="N6MQlaColZcBoYKsDwMd-6">
+          <mxGeometry relative="1" x="-0.2004" as="geometry">
+            <mxPoint x="1005.31" y="814" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-22" connectable="0" parent="N6MQlaColZcBoYKsDwMd-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=25;fontStyle=1" value="yes" vertex="1">
+          <mxGeometry relative="1" x="-0.6002" y="3" as="geometry">
+            <mxPoint x="43" y="-34" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-26" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=20;fontStyle=1" value="&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;all local farmer registered crops follow allocation policy?&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="302" x="1136.78" y="739" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-5" edge="1" parent="1" source="x4fzOsWF1VJp-K17JvPy-27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;strokeColor=default;curved=0;" target="N6MQlaColZcBoYKsDwMd-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x4fzOsWF1VJp-K17JvPy-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="read dry month" vertex="1">
+          <mxGeometry height="129" width="254.5" x="916.47" y="2252" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-53" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-55">
+          <mxGeometry relative="1" x="-0.1373" as="geometry">
+            <Array as="points">
+              <mxPoint x="1043.9" y="2492.5" />
+            </Array>
+            <mxPoint x="1043.7200000000003" y="2587" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-54" connectable="0" parent="N6MQlaColZcBoYKsDwMd-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=25;fontStyle=1" value="yes" vertex="1">
+          <mxGeometry relative="1" x="-0.7374" y="-2" as="geometry">
+            <mxPoint x="-9" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-66" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-67" connectable="0" parent="N6MQlaColZcBoYKsDwMd-66" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;horizontal=1;fontSize=25;fontStyle=1" value="no" vertex="1">
+          <mxGeometry relative="1" x="-0.5634" y="2" as="geometry">
+            <mxPoint x="-9" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=20;fontStyle=1" value="dry month occurrence?" vertex="1">
+          <mxGeometry height="135" width="187.06" x="1194" y="2425" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-29" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;strokeWidth=3;" target="N6MQlaColZcBoYKsDwMd-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="calculate crop plan" vertex="1">
+          <mxGeometry height="129" width="254.5" x="916.47" y="1676" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-40" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;strokeWidth=3;" target="N6MQlaColZcBoYKsDwMd-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="ask Ministry for approval" vertex="1">
+          <mxGeometry height="129" width="270.25" x="1400" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-50" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-12" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;strokeWidth=3;" target="R7onLxTYWBDRiXdGhuLL-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1212.5" y="1489.4" />
+              <mxPoint x="1439.1" y="1489.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-24" parent="1" style="line;strokeWidth=8;html=1;perimeter=backbonePerimeter;points=[];outlineConnect=0;" value="" vertex="1">
+          <mxGeometry height="10" width="187.06" x="1118.94" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-47" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;strokeWidth=3;" target="N6MQlaColZcBoYKsDwMd-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="exclude crops that are not chosen by the allocation policy" vertex="1">
+          <mxGeometry height="129" width="270.25" x="1400" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-30" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-28" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="x4fzOsWF1VJp-K17JvPy-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="calculate subtotal required quota" vertex="1">
+          <mxGeometry height="129" width="254.5" x="916.47" y="2003" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-43" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-31" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="record exception" vertex="1">
+          <mxGeometry height="129" width="270.25" x="1405" y="1676" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-35" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="receive written request" vertex="1">
+          <mxGeometry height="129" width="254.5" x="2013" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-41" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;strokeWidth=3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="N6MQlaColZcBoYKsDwMd-31">
+          <mxGeometry relative="1" x="0.6073" as="geometry">
+            <mxPoint x="2027.3100000000004" y="1740.5000000000005" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-42" connectable="0" parent="N6MQlaColZcBoYKsDwMd-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=25;fontStyle=1" value="yes" vertex="1">
+          <mxGeometry relative="1" x="0.3262" y="2" as="geometry">
+            <mxPoint x="6" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-44" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="N6MQlaColZcBoYKsDwMd-26">
+          <mxGeometry relative="1" x="0.2436" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-45" connectable="0" parent="N6MQlaColZcBoYKsDwMd-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=25;fontStyle=1" value="no" vertex="1">
+          <mxGeometry relative="1" x="0.1636" y="5" as="geometry">
+            <mxPoint x="164" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-34" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=20;fontStyle=1" value="&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;approved?&lt;/span&gt;" vertex="1">
+          <mxGeometry height="129" width="225.88" x="2027.31" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-14" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-48" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-64">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="66.24" y="1597.75" />
+              <mxPoint x="66.24" y="3251.39" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="receive notification including the crops won&#39;t get allocation this season" vertex="1">
+          <mxGeometry height="129" width="254.5" x="287.75" y="1533.25" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-3" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-55" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-4" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-55" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-55" parent="1" style="line;strokeWidth=8;html=1;perimeter=backbonePerimeter;points=[];outlineConnect=0;" value="" vertex="1">
+          <mxGeometry height="10" width="350" x="868.72" y="2556" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-7" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-56" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="R7onLxTYWBDRiXdGhuLL-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="calculate final total local farmer quota decreased by 80%" vertex="1">
+          <mxGeometry height="129" width="254.5" x="1160.28" y="2721" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-2" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-57" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="R7onLxTYWBDRiXdGhuLL-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="notify local farmer to expect 80% of their quota due to dry month" vertex="1">
+          <mxGeometry height="129" width="254.5" x="875" y="2721" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-62" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-60" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-64">
+          <mxGeometry relative="1" x="-0.1625" as="geometry">
+            <mxPoint x="414.3933982822018" y="3222.393398282202" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="get seasonal quota" vertex="1">
+          <mxGeometry height="129" width="254.5" x="287.75" y="2956" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-64" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="400" y="3248" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-70" edge="1" parent="1" source="R7onLxTYWBDRiXdGhuLL-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.984;entryY=0.605;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-60">
+          <mxGeometry relative="1" x="-0.013" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1555.1999999999998" y="2720" as="sourcePoint" />
+            <mxPoint x="557.25" y="3038.928571428571" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-8" edge="1" parent="1" source="N6MQlaColZcBoYKsDwMd-65" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.997;entryY=0.591;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="R7onLxTYWBDRiXdGhuLL-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N6MQlaColZcBoYKsDwMd-65" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="finalize subtotal as final total local farmer quota&amp;nbsp;" vertex="1">
+          <mxGeometry height="129" width="254.5" x="1412.88" y="2575" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-13" edge="1" parent="1" source="R7onLxTYWBDRiXdGhuLL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-64">
+          <mxGeometry relative="1" x="-0.0001" as="geometry">
+            <Array as="points">
+              <mxPoint x="143.6" y="2785.5" />
+              <mxPoint x="143.6" y="3252.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="receive notification about the decrease in quota percentage due to dry month" vertex="1">
+          <mxGeometry height="129" width="254.5" x="298" y="2721" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="notify local farmer their seasonal quota" vertex="1">
+          <mxGeometry height="129" width="254.5" x="1160.28" y="2970" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-11" edge="1" parent="1" source="R7onLxTYWBDRiXdGhuLL-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;curved=0;" target="N6MQlaColZcBoYKsDwMd-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R7onLxTYWBDRiXdGhuLL-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontSize=20;fontStyle=1" value="notify local farmer of the crops that will not get allocaiton" vertex="1">
+          <mxGeometry height="111.5" width="225.88" x="1326.12" y="1542" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
