@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mxfile host="app.diagrams.net" pages="8">
   <diagram name="first-cut partition UC01" id="cD472qpWjMI4kXLC9J6B">
-    <mxGraphModel dx="1864" dy="1086" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -233,7 +233,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Sequence diagram" id="Rk_TaTB1AOGEprihVtjO">
-    <mxGraphModel dx="4579" dy="2171" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="KIHG6j4b0McAzpnpaBiX-0" />
         <mxCell id="KIHG6j4b0McAzpnpaBiX-1" parent="KIHG6j4b0McAzpnpaBiX-0" />
@@ -503,7 +503,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="bw9odO08LVnWY5Wm9e1E" name="first-cut partition UC07">
-    <mxGraphModel dx="1864" dy="1086" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -767,7 +767,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="RfY1I5VZmmC6bQiIw-wI" name="UC03 first-cut DCD">
-    <mxGraphModel dx="1864" dy="1086" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -990,7 +990,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ASwrS0ZWYxqJsAGBf9GN" name="UC06-first cut partition">
-    <mxGraphModel dx="2047" dy="1192" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1108,7 +1108,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="9OuL8eyfUz_-oKkQ-6SZ-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value=":LocalFarmer" vertex="1">
+        <mxCell id="9OuL8eyfUz_-oKkQ-6SZ-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Local Farmer" vertex="1">
           <mxGeometry height="70" width="40" x="50" y="180" as="geometry" />
         </mxCell>
         <mxCell id="9OuL8eyfUz_-oKkQ-6SZ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=4;" value=":BookTurnHandler" vertex="1">
@@ -1147,7 +1147,7 @@
         <mxCell id="QtWTWsqfECoobfj8psQW-2" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;" value="&amp;#8592; [conflict] 1.4: displayAvailableTime(date, time)&lt;br&gt;&amp;#8592; [no conflict] 1.5: confirmTurnSchedule(date, time)" vertex="1">
           <mxGeometry height="50" width="210" x="100" y="272" as="geometry" />
         </mxCell>
-        <mxCell id="QtWTWsqfECoobfj8psQW-3" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;" value="[no conflict] 1.2: addPreference(preferredSlots, blockedSlots) &amp;#8594;" vertex="1">
+        <mxCell id="QtWTWsqfECoobfj8psQW-3" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;" value="[no conflict] 1.2: setPreferences(preferredSlots, blockedSlots) &amp;#8594;" vertex="1">
           <mxGeometry height="50" width="200" x="400" y="90" as="geometry" />
         </mxCell>
         <mxCell id="QtWTWsqfECoobfj8psQW-4" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;" value="1.2.1 : «create» SlotPreference(preferredSlots, blockedSlots) →" vertex="1">
