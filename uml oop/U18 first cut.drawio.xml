@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="mdX0P9zljgnd5e6EN2V3">
+    <mxGraphModel dx="1712" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Y8bQYTDWHOdJ6g0xno9O-1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Ministry" vertex="1">
+          <mxGeometry height="96" width="250" x="200" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="Y8bQYTDWHOdJ6g0xno9O-2" parent="Y8bQYTDWHOdJ6g0xno9O-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- chosenDryMonthPriorityPolicy : String&lt;div&gt;- chosenSummerAllocationPolicy : String&lt;/div&gt;&lt;div&gt;- approvedExceptions : String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="250" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Y8bQYTDWHOdJ6g0xno9O-3" parent="Y8bQYTDWHOdJ6g0xno9O-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="Y8bQYTDWHOdJ6g0xno9O-5" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="«controller»&lt;div&gt;policyHandler&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="160" x="240" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Y8bQYTDWHOdJ6g0xno9O-6" parent="Y8bQYTDWHOdJ6g0xno9O-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="26" width="160" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Y8bQYTDWHOdJ6g0xno9O-9" edge="1" parent="1" source="Y8bQYTDWHOdJ6g0xno9O-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.48;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Y8bQYTDWHOdJ6g0xno9O-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
