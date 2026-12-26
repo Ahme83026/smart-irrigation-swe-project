@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="rMDGbrSPacX4L10JQtWF">
+    <mxGraphModel dx="2054" dy="1137" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VVSX6kHBXrcQ9BEsN9Bx-5" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="LocalFarmer" vertex="1">
+          <mxGeometry height="140" width="160" x="160" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="VVSX6kHBXrcQ9BEsN9Bx-6" parent="VVSX6kHBXrcQ9BEsN9Bx-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- farmerID : int {key}&lt;/div&gt;- name : String&lt;div&gt;- nationalID : String&lt;/div&gt;&lt;div&gt;- phoneNumber : String&lt;/div&gt;&lt;div&gt;- smsOrApp : String&lt;/div&gt;&lt;div&gt;- secondContact : String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="88" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="VVSX6kHBXrcQ9BEsN9Bx-7" parent="VVSX6kHBXrcQ9BEsN9Bx-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="26" width="160" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="8b3KWGR5iYDj4v4d6x6O-1" edge="1" parent="1" source="VVSX6kHBXrcQ9BEsN9Bx-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="VVSX6kHBXrcQ9BEsN9Bx-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VVSX6kHBXrcQ9BEsN9Bx-8" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="«controller»&lt;div&gt;accountHandler&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="160" x="160" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="VVSX6kHBXrcQ9BEsN9Bx-9" parent="VVSX6kHBXrcQ9BEsN9Bx-8" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="26" width="160" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
