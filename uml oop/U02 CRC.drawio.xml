@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="afag8RANQk5UrI6nCZrA">
+    <mxGraphModel dx="2054" dy="1137" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="79gLD37ezV-Q6nBORdJw-1" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#A3B2D9;" value="accountHandler" vertex="1">
+          <mxGeometry height="140" width="220" x="180" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="79gLD37ezV-Q6nBORdJw-2" edge="1" parent="79gLD37ezV-Q6nBORdJw-1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="20" as="sourcePoint" />
+            <mxPoint x="150" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="79gLD37ezV-Q6nBORdJw-3" parent="79gLD37ezV-Q6nBORdJw-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="LocalFarmer" vertex="1">
+          <mxGeometry height="30" width="70" x="150" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="79gLD37ezV-Q6nBORdJw-6" parent="79gLD37ezV-Q6nBORdJw-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Update phone number" vertex="1">
+          <mxGeometry height="30" width="145" x="5" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="79gLD37ezV-Q6nBORdJw-7" parent="79gLD37ezV-Q6nBORdJw-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Update contact method" vertex="1">
+          <mxGeometry height="30" width="130" x="12.5" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="79gLD37ezV-Q6nBORdJw-8" parent="79gLD37ezV-Q6nBORdJw-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Update second contact" vertex="1">
+          <mxGeometry height="30" width="160" x="-2.5" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-7" parent="79gLD37ezV-Q6nBORdJw-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Update name" vertex="1">
+          <mxGeometry height="30" width="145" x="-20" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="79gLD37ezV-Q6nBORdJw-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Front of card" vertex="1">
+          <mxGeometry height="30" width="90" x="240" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="79gLD37ezV-Q6nBORdJw-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FBE3D9;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="440" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="79gLD37ezV-Q6nBORdJw-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="back of card" vertex="1">
+          <mxGeometry height="30" width="90" x="510" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-1" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#A3B2D9;" value="LocalFarmer" vertex="1">
+          <mxGeometry height="140" width="230" x="177.5" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-2" edge="1" parent="gwLZLchq-3BXi73MZfiu-1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="20" as="sourcePoint" />
+            <mxPoint x="150" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-4" parent="gwLZLchq-3BXi73MZfiu-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Request detail update" vertex="1">
+          <mxGeometry height="30" width="145" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-8" parent="gwLZLchq-3BXi73MZfiu-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="FarmerDB" vertex="1">
+          <mxGeometry height="30" width="97.5" x="142.5" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FBE3D9;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="460" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Front of card" vertex="1">
+          <mxGeometry height="30" width="90" x="240" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="back of card" vertex="1">
+          <mxGeometry height="30" width="90" x="530" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="FarmerID&lt;div&gt;name&lt;/div&gt;&lt;div&gt;nationalID&lt;/div&gt;&lt;div&gt;phoneNumber&lt;/div&gt;&lt;div&gt;smsOrApp&lt;/div&gt;&lt;div&gt;secondContact&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="97.5" x="460" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-13" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#A3B2D9;" value="FarmerDetailsScreen" vertex="1">
+          <mxGeometry height="140" width="260" x="175" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-14" edge="1" parent="gwLZLchq-3BXi73MZfiu-13" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="20" as="sourcePoint" />
+            <mxPoint x="150" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-15" parent="gwLZLchq-3BXi73MZfiu-13" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="accept updated farmer info" vertex="1">
+          <mxGeometry height="30" width="145" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-16" parent="gwLZLchq-3BXi73MZfiu-13" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="accountHandler" vertex="1">
+          <mxGeometry height="30" width="117.5" x="142.5" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-17" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#A3B2D9;" value="FarmerDB" vertex="1">
+          <mxGeometry height="140" width="260" x="557.5" y="1115" as="geometry" />
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-18" edge="1" parent="gwLZLchq-3BXi73MZfiu-17" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="20" as="sourcePoint" />
+            <mxPoint x="150" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gwLZLchq-3BXi73MZfiu-19" parent="gwLZLchq-3BXi73MZfiu-17" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="write farmer" vertex="1">
+          <mxGeometry height="30" width="145" y="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
