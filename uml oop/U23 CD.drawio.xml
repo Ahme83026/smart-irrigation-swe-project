@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="vbGO60yHx2bhiyeFI9ZN">
+    <mxGraphModel dx="2054" dy="1137" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Gatekeeper" vertex="1">
+          <mxGeometry height="60" width="30" x="170" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;«controller»&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;:malfunctionHandler&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="530" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-3" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="350" as="sourcePoint" />
+            <mxPoint x="530" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1: reportMalfunction(deviceID)" vertex="1">
+          <mxGeometry height="30" width="200" x="260" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;aG:SmartGate&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="990" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="680" y="355" as="sourcePoint" />
+            <mxPoint x="990" y="355" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.1: reportMalfunction(deviceID)" vertex="1">
+          <mxGeometry height="30" width="180" x="760" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="345" y="340" as="sourcePoint" />
+            <mxPoint x="385" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="830" y="340" as="sourcePoint" />
+            <mxPoint x="870" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;aD:SmartDevice&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="1280" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2: setFunctionalStatus(false)" vertex="1">
+          <mxGeometry height="30" width="160" x="1230" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-13" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="aSAgWaExtDl7NKk_Fta2-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1140" y="380" as="sourcePoint" />
+            <mxPoint x="1190" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aSAgWaExtDl7NKk_Fta2-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1230" y="470" as="sourcePoint" />
+            <mxPoint x="1250" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
