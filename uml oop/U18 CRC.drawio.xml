@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="KbMRpiD2EPBmZjOAR2V9">
+    <mxGraphModel dx="2054" dy="1137" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Uxo4MClwQJCvehdTpTht-1" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#A3B2D9;" value="policyHandler" vertex="1">
+          <mxGeometry height="140" width="220" x="170" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Uxo4MClwQJCvehdTpTht-2" edge="1" parent="Uxo4MClwQJCvehdTpTht-1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="20" as="sourcePoint" />
+            <mxPoint x="150" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Uxo4MClwQJCvehdTpTht-3" parent="Uxo4MClwQJCvehdTpTht-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ministry" vertex="1">
+          <mxGeometry height="30" width="70" x="150" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Uxo4MClwQJCvehdTpTht-8" parent="Uxo4MClwQJCvehdTpTht-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Create policy" vertex="1">
+          <mxGeometry height="30" width="100" x="20" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Front of card" vertex="1">
+          <mxGeometry height="30" width="90" x="235" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FBE3D9;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="490" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="back of card" vertex="1">
+          <mxGeometry height="30" width="90" x="560" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-5" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#A3B2D9;" value="Ministry" vertex="1">
+          <mxGeometry height="140" width="230" x="160" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-6" edge="1" parent="A-ybDJiq_ZAfFIQzNOr0-5" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="20" as="sourcePoint" />
+            <mxPoint x="150" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-7" parent="A-ybDJiq_ZAfFIQzNOr0-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Request policy creation" vertex="1">
+          <mxGeometry height="30" width="145" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-8" parent="A-ybDJiq_ZAfFIQzNOr0-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="policyDB" vertex="1">
+          <mxGeometry height="30" width="97.5" x="142.5" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Front of card" vertex="1">
+          <mxGeometry height="30" width="90" x="215" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FBE3D9;" value="" vertex="1">
+          <mxGeometry height="140" width="230" x="500" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;line-height: 180%;&quot;&gt;&lt;span&gt;chosenDryMonthPriorityPolicy&lt;/span&gt;&lt;div&gt;chosenSummerAllocationPolicy&lt;/div&gt;&lt;div&gt;approvedExceptions&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="120" x="500" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="back of card" vertex="1">
+          <mxGeometry height="30" width="90" x="560" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-16" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#A3B2D9;" value="PolicyScreen" vertex="1">
+          <mxGeometry height="140" width="230" x="150" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-17" edge="1" parent="A-ybDJiq_ZAfFIQzNOr0-16" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="20" as="sourcePoint" />
+            <mxPoint x="150" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-18" parent="A-ybDJiq_ZAfFIQzNOr0-16" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="accept policy info" vertex="1">
+          <mxGeometry height="30" width="145" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-19" parent="A-ybDJiq_ZAfFIQzNOr0-16" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="policyHandler" vertex="1">
+          <mxGeometry height="30" width="97.5" x="142.5" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Front of card" vertex="1">
+          <mxGeometry height="30" width="90" x="212.5" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-21" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#A3B2D9;" value="policyDB" vertex="1">
+          <mxGeometry height="140" width="260" x="530" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-22" edge="1" parent="A-ybDJiq_ZAfFIQzNOr0-21" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="20" as="sourcePoint" />
+            <mxPoint x="150" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="A-ybDJiq_ZAfFIQzNOr0-23" parent="A-ybDJiq_ZAfFIQzNOr0-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="write policy" vertex="1">
+          <mxGeometry height="30" width="145" y="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
